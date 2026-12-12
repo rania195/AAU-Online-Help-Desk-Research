@@ -1,4 +1,4 @@
-# Kickoff Meeting (reconstructed)
+# Kickoff Meeting
 **Purpose:** Divide responsibilities for the group research project.
 **Roles agreed:**
 - Member 1: Research design and proposal
