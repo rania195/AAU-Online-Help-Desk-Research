@@ -6,7 +6,6 @@ DeLone, W. H., & McLean, E. R. (2003). The DeLone and McLean model of informatio
 
 Kedir, A. (2018). *Determinant factors of students satisfaction with university portal services in Addis Ababa University*. Addis Ababa University Institutional Repository. https://etd.aau.edu.et/items/ca45afde-12fc-432b-8351-29837657afaa
 
-Kelly, C. M., Vins, H., Spicer, J. O., Mengistu, B. S., Wilson, D. R., Derbew, M., Bekele, A., Haile Mariam, D., del Rio, C., & Kempker, R. R. (2019). The rapid scale up of medical education in Ethiopia: Medical student experiences and the role of e-learning at Addis Ababa University. *PLOS ONE, 14*(9), e0221989. https://doi.org/10.1371/journal.pone.0221989
 
 Kim-Soon, N., Abd Rahman, N., & Muhudin Ahmed, M. (2014). E-service quality in higher education and frequency of use of the service. *International Education Studies, 7*(3), 1–10. https://doi.org/10.5539/ies.v7n3p1
 
