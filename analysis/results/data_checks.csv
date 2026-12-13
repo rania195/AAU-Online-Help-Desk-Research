@@ -1,0 +1,14 @@
+check,count
+submitted_responses,50
+eligible,48
+excluded,2
+users,4
+nonusers,44
+request_submitters,3
+response_recipients,1
+nonusers_with_reason,44
+nonusers_missing_reason,0
+open_ended_nonblank,20
+aware_nonusers_selecting_unaware,2
+non_submitter_users_with_response_answer,1
+submitters_without_response_rating_time,2
